@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_bg_start">#4D242934</color>
+    <color name="widget_bg_end">#6B181C24</color>
+    <color name="widget_border">#2EFFFFFF</color>
+
+    <color name="widget_btn_primary_bg">#33FFFFFF</color>
+    <color name="widget_btn_primary_border">#29FFFFFF</color>
+    <color name="widget_btn_primary_text">#FFFFFFFF</color>
+
+    <color name="widget_btn_secondary_bg">#1AFFFFFF</color>
+    <color name="widget_btn_secondary_border">#14FFFFFF</color>
+    <color name="widget_btn_secondary_text">#E6FFFFFF</color>
+
+    <color name="widget_title_text">#D9FFFFFF</color>
+    <color name="widget_subtitle_text">#A6FFFFFF</color>
+
+    <color name="app_bg">#11141B</color>
+    <color name="card_bg">#1C212C</color>
+    <color name="card_border">#26FFFFFF</color>
+    <color name="status_ok">#4ADE80</color>
+    <color name="status_warn">#FBBF24</color>
+</resources>

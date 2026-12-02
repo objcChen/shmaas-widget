@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">随申行快捷</string>
+    <string name="widget_label">随申行快捷 (2x1)</string>
+    <string name="widget_title">随申行</string>
+    <string name="btn_transit_code">乘车码</string>
+    <string name="btn_parking_pay">停车缴费</string>
+    <string name="notif_channel_name">屏幕亮度恢复监控</string>
+    <string name="notif_title">屏幕亮度保护中</string>
+    <string name="notif_text">退出随申行后将自动恢复原屏幕亮度</string>
+</resources>
